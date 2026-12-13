@@ -1,8 +1,8 @@
 /* ==========================================================
-   base.css — global styles: reset, body, headings, layout helpers
+   base.css — общие стили: сброс, body, заголовки, помощники для вёрстки
    ========================================================== */
 
-/* A tiny reset so every browser starts from the same place */
+/* Небольшой сброс, чтобы все браузеры начинали одинаково */
 *,
 *::before,
 *::after {
@@ -13,7 +13,7 @@ body {
   margin: 0;
   min-height: 100vh;
   display: flex;
-  flex-direction: column; /* keeps the footer at the bottom */
+  flex-direction: column; /* прижимает футер к низу страницы */
   background: var(--color-bg);
   color: var(--color-text);
   font-family: var(--font-body);
@@ -37,7 +37,7 @@ h1 { font-size: var(--text-2xl); }
 h2 { font-size: var(--text-xl); }
 h3 { font-size: var(--text-lg); }
 
-/* Bigger headings on wider screens (mobile-first) */
+/* На широких экранах заголовки больше (сначала мобильная версия) */
 @media (min-width: 600px) {
   h1 { font-size: var(--text-3xl); }
 }
@@ -55,13 +55,13 @@ img {
   display: block;
 }
 
-/* Clear focus ring for keyboard users. Never remove it! */
+/* Заметная рамка фокуса для работы с клавиатуры. Никогда не удаляйте её! */
 :focus-visible {
   outline: 3px solid var(--color-primary);
   outline-offset: 3px;
 }
 
-/* Centered column for page content */
+/* Колонка по центру для содержимого страницы */
 .container {
   width: 100%;
   max-width: var(--content-width);
@@ -77,7 +77,7 @@ img {
   color: var(--color-muted);
 }
 
-/* Hidden on screen but still read by screen readers */
+/* Не видно на экране, но читается экранным диктором */
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -87,7 +87,7 @@ img {
   white-space: nowrap;
 }
 
-/* "Skip to content" link: appears when a keyboard user presses Tab */
+/* Ссылка «Перейти к содержимому»: появляется при нажатии Tab */
 .skip-link {
   position: absolute;
   left: var(--space-4);
@@ -103,7 +103,7 @@ img {
   top: var(--space-4);
 }
 
-/* Respect people who turn off animations in their OS settings */
+/* Уважаем тех, кто отключил анимации в настройках системы */
 @media (prefers-reduced-motion: reduce) {
   * {
     animation: none !important;

@@ -1,5 +1,5 @@
 // ==========================================================
-// nav.js — opens and closes the mobile menu
+// nav.js — открывает и закрывает мобильное меню
 // ==========================================================
 
 const toggle = document.querySelector(".nav-toggle");
@@ -7,11 +7,11 @@ const list = document.querySelector(".nav-list");
 
 toggle.addEventListener("click", () => {
   const isOpen = list.classList.toggle("is-open");
-  // aria-expanded tells screen readers whether the menu is open
+  // aria-expanded сообщает экранному диктору, открыто ли меню
   toggle.setAttribute("aria-expanded", String(isOpen));
 });
 
-// Close the menu with the Escape key
+// Закрываем меню клавишей Escape
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && list.classList.contains("is-open")) {
     list.classList.remove("is-open");
