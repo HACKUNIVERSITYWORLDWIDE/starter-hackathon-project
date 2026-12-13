@@ -1,8 +1,8 @@
 /* ==========================================================
-   components.css — переиспользуемые части: меню, кнопки, карточки, футер
+   components.css — reusable pieces: nav, buttons, cards, footer
    ========================================================== */
 
-/* ---------- Шапка сайта и навигация ---------- */
+/* ---------- Site header + navigation ---------- */
 .site-header {
   border-bottom: 1px solid var(--color-border);
 }
@@ -27,7 +27,7 @@
 }
 
 .nav-toggle {
-  /* Кнопка-бургер: видна только на маленьких экранах */
+  /* Burger button: visible only on small screens */
   min-height: var(--tap-size);
   min-width: var(--tap-size);
   background: none;
@@ -39,7 +39,7 @@
 }
 
 .nav-list {
-  display: none; /* на телефоне скрыто, пока не нажмут бургер */
+  display: none; /* hidden on mobile until the burger opens it */
   list-style: none;
   margin: 0;
   padding: 0;
@@ -73,7 +73,7 @@
   background: var(--color-surface-2);
 }
 
-/* Текущая страница */
+/* The page you are on */
 .nav-list a[aria-current="page"] {
   color: var(--color-text);
   font-weight: 600;
@@ -97,7 +97,7 @@
   }
 }
 
-/* ---------- Кнопки ---------- */
+/* ---------- Buttons ---------- */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -142,7 +142,7 @@
   gap: var(--space-3);
 }
 
-/* ---------- Карточки ---------- */
+/* ---------- Cards ---------- */
 .card {
   background: var(--color-surface);
   border: 1px solid var(--color-border);
@@ -153,7 +153,7 @@
 .card-grid {
   display: grid;
   gap: var(--space-4);
-  grid-template-columns: 1fr; /* 1 колонка на телефоне */
+  grid-template-columns: 1fr; /* 1 column on phones */
 }
 
 @media (min-width: 600px) {
@@ -168,7 +168,7 @@
   }
 }
 
-/* ---------- Hero (верх главной страницы) ---------- */
+/* ---------- Hero (home page top) ---------- */
 .hero {
   padding: var(--space-16) 0 var(--space-12);
 }
@@ -179,7 +179,7 @@
   max-width: 40ch;
 }
 
-/* ---------- Футер ---------- */
+/* ---------- Footer ---------- */
 .site-footer {
   border-top: 1px solid var(--color-border);
   padding: var(--space-6) 0;
@@ -187,7 +187,7 @@
   color: var(--color-muted);
 }
 
-/* Убираем лишний отступ под последним абзацем в карточке */
+/* Remove the extra space under the last paragraph inside a card */
 .card > :last-child {
   margin-bottom: 0;
 }
