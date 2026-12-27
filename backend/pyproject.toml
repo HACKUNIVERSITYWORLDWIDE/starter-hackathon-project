@@ -1,0 +1,21 @@
+[project]
+name = "socmind-backend"
+version = "0.1.0"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+# "." exposes `app`, ".." exposes the top-level `detection` package.
+pythonpath = [".", ".."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+strict = true
+plugins = ["pydantic.mypy"]
+mypy_path = ["..", "."]
+explicit_package_bases = true

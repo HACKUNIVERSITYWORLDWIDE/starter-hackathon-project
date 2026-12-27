@@ -1,0 +1,10 @@
+id: SOC-AUTH-001
+title: Repeated failed logins from one source
+severity: high
+mitre_technique: T1110
+match:
+  event_type: authentication
+  outcome: failure
+group_by: source_ip
+threshold: 5
+window_seconds: 60
